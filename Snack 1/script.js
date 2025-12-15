@@ -25,4 +25,8 @@ for (let i = 0; i < biciclette.length; i++) { //ciclo for per ciclare tutte le b
     }
 }
 
+const risultatoBicicletta = document.getElementById('messaggio'); //seleziono lelemeto html
+
+risultatoBicicletta.innerHTML = `La bicicletta più leggera è <b>${biciclettaPiuLeggera.nome}</b> con un peso di ${biciclettaPiuLeggera.peso} grammi.`; //stampo a schermo il risultato usanto innerhtml e templte literal
+
 console.log("La bicicletta più leggera è " + biciclettaPiuLeggera.nome + " con un peso di " + biciclettaPiuLeggera.peso + " grammi.");
